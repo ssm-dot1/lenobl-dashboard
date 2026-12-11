@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-12-09T13:47",
-    "status": "partial",
-    "note": "Плановый ежечасный запуск: WebFetch к t.me/s/lenoblinvest не получил разрешения (PROVENANCE_REQUIRED, запрос отозван по таймауту); t.me, tgstat.ru, VK, MAX/MXStat из окружения недоступны (сетевой allowlist). Telegram, MAX, VK и подписчики площадок не обновлены, файлы оставлены как есть. Суточная часть за 09.12 выполнена в 09:50."
-  },
-  {
     "at": "2026-12-09T14:48",
     "status": "partial",
     "note": "Плановый ежечасный запуск: со страницы t.me/lenoblinvest получено число подписчиков Telegram — 2 196 (было 2 197 в 09:50); обновлены tg_history, tg_subs_daily, platforms. Лента t.me/s/lenoblinvest недоступна (PROVENANCE_REQUIRED), TGStat/Telemetr, VK, MAX/MXStat из окружения недоступны (сетевой allowlist) — посты TG, MAX и VK не обновлены, файлы оставлены как есть. Суточная часть за 09.12 выполнена в 09:50."
@@ -246,6 +241,11 @@
   },
   {
     "at": "2026-12-11T14:47",
+    "status": "partial",
+    "note": "Плановый ежечасный запуск. Telegram: WebFetch к t.me/s/lenoblinvest не получил разрешения (PROVENANCE_REQUIRED), поиск не вернул ссылок на ленту и TGStat; VK, MAX/MXStat недоступны (allowlist). Telegram (подписчики 2 197 на 10.12 11:48), MAX, VK и platforms.json оставлены без изменений. Суточная часть за 11.12 уже выполнена в 09:48."
+  },
+  {
+    "at": "2026-12-11T15:47",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram: WebFetch к t.me/s/lenoblinvest не получил разрешения (PROVENANCE_REQUIRED), поиск не вернул ссылок на ленту и TGStat; VK, MAX/MXStat недоступны (allowlist). Telegram (подписчики 2 197 на 10.12 11:48), MAX, VK и platforms.json оставлены без изменений. Суточная часть за 11.12 уже выполнена в 09:48."
   }

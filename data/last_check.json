@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-12-13T10:47",
-    "status": "partial",
-    "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: WebFetch к t.me/s/lenoblinvest и tgstat.ru не получил разрешения (PROVENANCE_REQUIRED), поиск не вернул ссылок на ленту канала или страницу MAX — Telegram (подписчики 2 197 на 10.12 11:48), MAX, VK и platforms.json без изменений. Суточная часть за 13.12 уже выполнена в 09:50."
-  },
-  {
     "at": "2026-12-13T11:47",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: WebFetch к t.me/s/lenoblinvest не получил разрешения (PROVENANCE_REQUIRED), поиск не вернул ссылок на ленту канала, TGStat или страницу MAX — Telegram (подписчики 2 197 на 10.12 11:48), MAX, VK и platforms.json без изменений. Суточная часть за 13.12 уже выполнена в 09:50."
@@ -248,5 +243,10 @@
     "at": "2026-12-15T11:53",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 193 (без изменений) → tg_history.json (точка 11:53 МСК); строка за 15.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Свежая лента t.me/s/lenoblinvest недоступна: WebFetch не получил разрешения (PROVENANCE_REQUIRED), поиск находит только архивную страницу (посты 3111–3132) — tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, Telemetr, VK, MAX: WebFetch не получил разрешения, страницы этих каналов, в том числе на MXStat, поиск не находит — данные VK и MAX без изменений. Суточная часть за 15.12 выполнена в 09:53."
+  },
+  {
+    "at": "2026-12-15T12:47",
+    "status": "partial",
+    "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 193 (без изменений) → tg_history.json (точка 12:47 МСК); строка за 15.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Лента t.me/s/lenoblinvest недоступна: WebFetch не получил разрешения (PROVENANCE_REQUIRED), поиск находит только архивную страницу — tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, VK, MAX: WebFetch не получил разрешения; страницы этих каналов, в том числе на Telemetr и MXStat, поиск не находит — данные VK и MAX без изменений. Суточная часть за 15.12 выполнена в 09:53."
   }
 ]

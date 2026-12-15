@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-12-13T21:47",
-    "status": "partial",
-    "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: прямой доступ к t.me и vk.com запрещён сетевыми настройками сессии, WebFetch к t.me/s/lenoblinvest и vk.com/lenoblinvest не получил разрешения (PROVENANCE_REQUIRED), поиск не вернул ссылок на ленту канала, TGStat, VK или страницу MAX — Telegram (подписчики 2 197 на 10.12 11:48), MAX, VK и platforms.json без изменений. Суточная часть за 13.12 уже выполнена в 09:50."
-  },
-  {
     "at": "2026-12-13T22:47",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: WebFetch к t.me/s/lenoblinvest не получил разрешения (PROVENANCE_REQUIRED), поиск не вернул ссылок на ленту канала, TGStat, VK или страницу MAX — Telegram (подписчики 2 197 на 10.12 11:48), MAX, VK и platforms.json без изменений. Суточная часть за 13.12 уже выполнена в 09:50."
@@ -248,5 +243,10 @@
     "at": "2026-12-15T22:48",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 193 (без изменений) → tg_history.json (точка 22:48 МСК); строка за 15.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Лента t.me/s/lenoblinvest: WebFetch не получил разрешения (PROVENANCE_REQUIRED), через поиск доступна только старая страница ленты (посты 3111–3132) — tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, VK, MAX: WebFetch не получил разрешения; страницы канала на TGStat, Telemetr, MXStat, в MAX и VK поиск не нашёл — данные VK и MAX без изменений. Суточная часть за 15.12 выполнена в 09:53."
+  },
+  {
+    "at": "2026-12-15T23:52",
+    "status": "partial",
+    "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 193 (без изменений) → tg_history.json (точка 23:52 МСК); строка за 15.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Лента t.me/s/lenoblinvest: WebFetch не получил разрешения (PROVENANCE_REQUIRED), через поиск доступна только старая страница ленты (посты 3111–3132), переход с неё на более новые посты тоже не разрешён — tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, VK, MAX: WebFetch не получил разрешения; страницы канала на TGStat, Telemetr, MXStat, в MAX и его ленту в VK поиск не нашёл — данные VK и MAX без изменений. Суточная часть за 15.12 выполнена в 09:53."
   }
 ]

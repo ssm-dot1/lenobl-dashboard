@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-12-13T06:47",
-    "status": "partial",
-    "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: WebFetch к t.me/s/lenoblinvest не получил разрешения (PROVENANCE_REQUIRED), поиск не вернул ссылок на ленту канала; прямой доступ к t.me, tgstat.ru, vk.com и max.ru из среды закрыт сетевыми настройками (403). Telegram (подписчики 2 197 на 10.12 11:48), MAX, VK и platforms.json оставлены без изменений. Суточная часть за 13.12 будет выполнена в первом запуске после 09:00 МСК."
-  },
-  {
     "at": "2026-12-13T07:47",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: WebFetch к t.me/s/lenoblinvest не получил разрешения (PROVENANCE_REQUIRED), поиск не вернул ссылок на ленту канала; прямой доступ к t.me, tgstat.ru, vk.com и max.ru из среды закрыт сетевыми настройками (403). Telegram (подписчики 2 197 на 10.12 11:48), MAX, VK и platforms.json оставлены без изменений. Суточная часть за 13.12 будет выполнена в первом запуске после 09:00 МСК."
@@ -248,5 +243,10 @@
     "at": "2026-12-15T07:47",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: прямой доступ к t.me, tgstat.ru, vk.com и max.ru запрещён сетевыми настройками сессии (HTTP 403 прокси), WebFetch к t.me/lenoblinvest, t.me/s/lenoblinvest, tgstat.ru, vk.com/lenoblinvest и max.ru не получил разрешения (PROVENANCE_REQUIRED), веб-поиск страниц этих каналов не находит — tg_posts, tg_history (подписчики 2 193 на 14.12 10:47), MAX, VK и platforms.json без изменений. Суточная часть за 15.12 — в первом запуске после 09:00 МСК."
+  },
+  {
+    "at": "2026-12-15T08:47",
+    "status": "partial",
+    "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: WebFetch к t.me/s/lenoblinvest, tgstat.ru, vk.com/lenoblinvest и max.ru не получил разрешения (PROVENANCE_REQUIRED), веб-поиск страниц этих каналов, в том числе на Telemetr и MXStat, не находит — tg_posts, tg_history (подписчики 2 193 на 14.12 10:47), MAX, VK и platforms.json без изменений. Суточная часть за 15.12 — в первом запуске после 09:00 МСК."
   }
 ]

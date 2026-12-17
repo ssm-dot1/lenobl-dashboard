@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-12-15T06:47",
-    "status": "partial",
-    "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: WebFetch к t.me/s/lenoblinvest, tgstat.ru, vk.com/lenoblinvest и max.ru не получил разрешения (PROVENANCE_REQUIRED), веб-поиск страниц этих каналов, в том числе на Telemetr и MXStat, не находит — tg_posts, tg_history (подписчики 2 193 на 14.12 10:47), MAX, VK и platforms.json без изменений. Суточная часть за 15.12 — в первом запуске после 09:00 МСК."
-  },
-  {
     "at": "2026-12-15T07:47",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram, TGStat, VK, MAX: прямой доступ к t.me, tgstat.ru, vk.com и max.ru запрещён сетевыми настройками сессии (HTTP 403 прокси), WebFetch к t.me/lenoblinvest, t.me/s/lenoblinvest, tgstat.ru, vk.com/lenoblinvest и max.ru не получил разрешения (PROVENANCE_REQUIRED), веб-поиск страниц этих каналов не находит — tg_posts, tg_history (подписчики 2 193 на 14.12 10:47), MAX, VK и platforms.json без изменений. Суточная часть за 15.12 — в первом запуске после 09:00 МСК."
@@ -248,5 +243,10 @@
     "at": "2026-12-17T07:48",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 194 (без изменений) → tg_history.json (точка 07:48 МСК); строки за 17.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Лента t.me/s/lenoblinvest отдала сохранённую копию от 14.10.2026 (посты 5622–5637) — она старее уже внесённых данных, поэтому tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, VK, MAX: WebFetch не получил разрешения (PROVENANCE_REQUIRED); страницы канала на TGStat, Telemetr, MXStat, в MAX и VK поиск не нашёл — данные VK и MAX без изменений. Суточная часть за 17.12 — в первом запуске после 09:00 МСК."
+  },
+  {
+    "at": "2026-12-17T08:48",
+    "status": "partial",
+    "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 194 (без изменений) → tg_history.json (точка 08:48 МСК); строки за 17.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Лента t.me/s/lenoblinvest отдала сохранённую копию от 14.10.2026 (посты 5622–5637) — она старее уже внесённых данных, поэтому tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, Telemetr, VK, MAX: WebFetch не получил разрешения (PROVENANCE_REQUIRED); страницы канала на этих площадках и в MXStat поиск не нашёл — данные VK и MAX без изменений. Суточная часть за 17.12 — в первом запуске после 09:00 МСК."
   }
 ]

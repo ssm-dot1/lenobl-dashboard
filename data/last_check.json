@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-12-16T07:47",
-    "status": "partial",
-    "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 193 (без изменений) → tg_history.json (точка 07:47 МСК); строка за 16.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Лента t.me/s/lenoblinvest: WebFetch не получил разрешения (PROVENANCE_REQUIRED), через поиск доступны только старые посты — tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). Страницы канала на TGStat, Telemetr, в MAX и на MXStat поиск не нашёл, поиск по VK вернул ошибку — данные VK и MAX без изменений. Суточная часть за 16.12 — в первый запуск после 09:00 МСК."
-  },
-  {
     "at": "2026-12-16T08:48",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 194 (было 2 193, +1) → tg_history.json (точка 08:48 МСК), tg_subs_daily.json (строка за 16.12 обновлена), platforms.json (новая строка за 16.12). Лента t.me/s/lenoblinvest отдалась только в виде сохранённой копии от 14.10.2026 (посты до 5637), она старее внесённых данных — tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, Telemetr, VK, MAX: WebFetch не получил разрешения (PROVENANCE_REQUIRED); страницы канала на TGStat, Telemetr, MXStat, в MAX и VK поиск не нашёл — данные VK и MAX без изменений. Суточная часть за 16.12 — в первый запуск после 09:00 МСК."
@@ -248,5 +243,10 @@
     "at": "2026-12-18T08:48",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram: страница t.me/lenoblinvest — 2 197 подписчиков, добавлена точка в tg_history; tg_subs_daily за 18.12 уже 2 197 — без изменений. Лента t.me/s/lenoblinvest не открылась (WebFetch — PROVENANCE_REQUIRED, запрос разрешения без ответа; прямой доступ к t.me, tgstat.ru, vk.com, max.ru закрыт прокси, HTTP 403) — tg_posts, tg_posts_history не менялись. TGStat/Telemetr, VK и MAX/MXStat недоступны — данные без изменений. Суточная часть за 18.12 — в первом запуске после 09:00 МСК."
+  },
+  {
+    "at": "2026-12-18T09:48",
+    "status": "partial",
+    "note": "Плановый запуск + суточная часть за 18.12. Обновлено: fx (курсы ЦБ на 18.12: USD 83,2852, EUR 89,1485, CNY 12,3969), oil (Brent 17.12 — $89,66), news_rf (+4: курсы ЦБ, недельная инфляция, Brent, индекс Мосбиржи), news_lo (+2: встреча с делегацией Монголии, гранты НКО). key_rate не менялась — заседание ЦБ 18.12, решение ожидается в 13:30 МСК, войдёт в следующие запуски. Telegram: t.me/s/lenoblinvest и t.me/lenoblinvest не открылись (WebFetch — PROVENANCE_REQUIRED, запрос разрешения без ответа; прямой доступ к t.me, tgstat.ru, vk.com, max.ru закрыт прокси, HTTP 403) — tg_posts, tg_posts_history, tg_history, tg_subs_daily без изменений (последнее значение 2 197 на 08:48 МСК). TGStat/Telemetr, VK, MAX/MXStat недоступны — platforms, vk_posts и файлы MAX без изменений. События/компании/вакансии/программы — свежих данных со ссылкой не найдено."
   }
 ]

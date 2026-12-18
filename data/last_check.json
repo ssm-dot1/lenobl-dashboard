@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-12-16T11:53",
-    "status": "partial",
-    "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 194 (без изменений) → tg_history.json (точка 11:53 МСК); строка за 16.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Лента t.me/s/lenoblinvest отдалась только в виде сохранённой копии от 14.10.2026 (посты до 5637), она старее внесённых данных — tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, VK, MAX: WebFetch не получил разрешения (PROVENANCE_REQUIRED). MXStat теперь перенаправляет на maxads.ru, страницу канала «Экономика Ленобласти» поиск там не нашёл; Telemetr — поиск ничего не нашёл. Данные VK и MAX без изменений. Суточная часть за 16.12 выполнена в запуске 09:49."
-  },
-  {
     "at": "2026-12-16T12:52",
     "status": "partial",
     "note": "Плановый ежечасный запуск. Telegram: подписчики получены со страницы t.me/lenoblinvest — 2 194 (без изменений) → tg_history.json (точка 12:52 МСК); строка за 16.12 в tg_subs_daily.json и platforms.json не менялись, число то же. Лента t.me/s/lenoblinvest отдалась только в виде сохранённой копии от 14.10.2026 (посты до 5637), она старее внесённых данных — tg_posts и tg_posts_history без изменений (последний внесённый пост — 13.11). TGStat, VK, MAX: WebFetch не получил разрешения (PROVENANCE_REQUIRED); страницы канала на TGStat, Telemetr, в MAX и VK поиск не нашёл, MXStat отдельно не проверялся — данные VK и MAX без изменений. Суточная часть за 16.12 выполнена в запуске 09:49."
@@ -248,5 +243,10 @@
     "at": "2026-12-18T12:48",
     "status": "partial",
     "note": "Плановый часовой запуск. Telegram: t.me/s/lenoblinvest не открылась (WebFetch — PROVENANCE_REQUIRED, запрос разрешения без ответа; прямой доступ к t.me закрыт прокси), поиск не дал ссылки на ленту канала — tg_posts, tg_posts_history, tg_history, tg_subs_daily без изменений (последнее значение 2 197 на 08:48 МСК). TGStat/Telemetr, VK, MAX/MXStat недоступны — platforms, vk_posts и файлы MAX без изменений. Суточная часть за 18.12 уже выполнена в 09:48; решение ЦБ по ключевой ставке ожидается в 13:30 МСК — key_rate обновится в следующих запусках."
+  },
+  {
+    "at": "2026-12-18T13:50",
+    "status": "partial",
+    "note": "Плановый часовой запуск. Ключевая ставка: ЦБ 18.12 сохранил 14% (РБК) — добавлена точка в key_rate. Telegram: t.me/s/lenoblinvest не открылась (WebFetch — PROVENANCE_REQUIRED, поиск не дал ссылки на ленту) — tg_posts, tg_posts_history, tg_history, tg_subs_daily без изменений (последнее значение 2 197 на 08:48 МСК). TGStat/Telemetr, VK, MAX/MXStat недоступны — platforms, vk_posts и файлы MAX без изменений. Суточная часть за 18.12 выполнена в 09:48."
   }
 ]
